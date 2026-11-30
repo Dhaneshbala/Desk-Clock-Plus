@@ -121,9 +121,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "../Gerber/")
 		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
@@ -452,7 +452,7 @@
 			(at -10.5 11.4 90)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "afda0210-00ed-4c66-bf8a-87400890ade7")
+			(uuid "88db792b-ff89-46ce-879f-40c8d3bea35f")
 			(effects
 				(font
 					(size 1 1)
@@ -464,7 +464,7 @@
 			(at 0 14.6 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "96d27f78-763f-467c-9676-b035dc9aaafb")
+			(uuid "b27c12e8-e3f9-4415-8eb1-cabf5dd02f16")
 			(effects
 				(font
 					(size 1 1)
@@ -477,7 +477,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c66ed2a9-3213-4b3c-b762-b3ee6ffd7f24")
+			(uuid "8e164397-77d8-4a01-9d3e-e0c2b3ad4247")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -490,7 +490,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "88e555df-3739-450b-b324-0d3d6adf9704")
+			(uuid "3d925580-f3ad-46ac-85e9-75664772c966")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -749,6 +749,54 @@
 					(thickness 0.15)
 				)
 			)
+		)
+		(pad "" smd rect
+			(at -2.9 2.46 270)
+			(size 0.9 0.9)
+			(layers "F.Paste")
+			(uuid "58a8309b-0d43-4d2e-971e-228b1c8d8d0b")
+		)
+		(pad "" smd rect
+			(at -2.9 3.86)
+			(size 0.9 0.9)
+			(layers "F.Paste")
+			(uuid "d6ef9d7f-be2f-4a42-b07a-af1d0d891664")
+		)
+		(pad "" smd rect
+			(at -1.5 1.06 270)
+			(size 0.9 0.9)
+			(layers "F.Paste")
+			(uuid "1a2b4763-6ed6-46bc-84cd-802084d13baa")
+		)
+		(pad "" smd rect
+			(at -1.5 2.46 270)
+			(size 0.9 0.9)
+			(layers "F.Paste")
+			(uuid "31eee996-7bb9-4832-91be-d5986c3572df")
+		)
+		(pad "" smd rect
+			(at -1.5 3.86 270)
+			(size 0.9 0.9)
+			(layers "F.Paste")
+			(uuid "fe89e275-934e-4dd7-b748-c1c131bcd99c")
+		)
+		(pad "" smd rect
+			(at -0.1 1.06 270)
+			(size 0.9 0.9)
+			(layers "F.Paste")
+			(uuid "0ed830ad-57da-4b5a-a3a5-9c8715c02dd0")
+		)
+		(pad "" smd rect
+			(at -0.1 2.46 270)
+			(size 0.9 0.9)
+			(layers "F.Paste")
+			(uuid "e6de18a8-335d-4a23-9427-27112103d7bd")
+		)
+		(pad "" smd rect
+			(at -0.1 3.86 270)
+			(size 0.9 0.9)
+			(layers "F.Paste")
+			(uuid "682deb81-a3d0-4b00-909c-de3ed7bef9d7")
 		)
 		(pad "1" smd rect
 			(at -8.75 -5.26)
@@ -1110,6 +1158,24 @@
 			(pintype "passive")
 			(uuid "bdc3115c-4b9b-4e9d-a71a-7387e7ad3693")
 		)
+		(pad "41" thru_hole circle
+			(at -2.2 2.46)
+			(size 0.6 0.6)
+			(drill 0.3)
+			(property pad_prop_heatsink)
+			(layers "*.Cu" "F.Mask")
+			(remove_unused_layers no)
+			(zone_connect 2)
+			(uuid "65252719-d21e-46ff-80ad-28f604fda713")
+		)
+		(pad "41" smd rect
+			(at -1.5 2.46 270)
+			(size 3.9 3.9)
+			(property pad_prop_heatsink)
+			(layers "F.Cu" "F.Mask")
+			(zone_connect 2)
+			(uuid "a67c393b-d4ab-4899-bfc5-2688e93137e1")
+		)
 		(zone
 			(layers "F.Cu" "B.Cu")
 			(uuid "32f14d22-2d75-4fe2-a98b-cbf72957a651")
@@ -1141,7 +1207,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "kicad-embed://ESP32-S3-WROOM-1.step"
+		(model "${KICAD10_3DMODEL_DIR}/RF_Module.3dshapes/ESP32-S3-WROOM-1.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7859,7 +7925,7 @@
 	)
 	(segment
 		(start 77.5 59)
-		(end 87 59)
+		(end 79 59)
 		(width 0.25)
 		(layer "B.Cu")
 		(net "GND")
@@ -8032,6 +8098,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "c4de1b6f-9db5-43a5-82b0-56aac24c80c1")
+	)
+	(segment
+		(start 79 59)
+		(end 87 59)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "c8b4787b-65e3-41ba-8857-fed36df64376")
 	)
 	(segment
 		(start 97.425 85.579862)
@@ -9392,6 +9466,50 @@
 		(layer "F.Cu")
 		(net "Net-(Q1-B)")
 		(uuid "9e8a8bc8-8fae-47ba-961c-5c1557ae6b25")
+	)
+	(zone
+		(net "GND")
+		(layer "B.Cu")
+		(uuid "fa26dc72-0823-4b9d-925b-083a298fe865")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0.5)
+		)
+		(min_thickness 0.25)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 79.5 64.5) (xy 83.5 64.5) (xy 83.5 69) (xy 79.5 69)
+			)
+		)
+		(filled_polygon
+			(layer "B.Cu")
+			(pts
+				(xy 83.443039 64.645185) (xy 83.488794 64.697989) (xy 83.5 64.7495) (xy 83.5 68.876) (xy 83.480315 68.943039)
+				(xy 83.427511 68.988794) (xy 83.376 69) (xy 79.935952 69) (xy 79.868913 68.980315) (xy 79.848271 68.963681)
+				(xy 79.536319 68.651729) (xy 79.502834 68.590406) (xy 79.5 68.564048) (xy 79.5 66.521153) (xy 80.0995 66.521153)
+				(xy 80.0995 66.678846) (xy 80.130261 66.833489) (xy 80.130264 66.833501) (xy 80.190602 66.979172)
+				(xy 80.190609 66.979185) (xy 80.27821 67.110288) (xy 80.278213 67.110292) (xy 80.389707 67.221786)
+				(xy 80.389711 67.221789) (xy 80.520814 67.30939) (xy 80.520827 67.309397) (xy 80.666498 67.369735)
+				(xy 80.666503 67.369737) (xy 80.821153 67.400499) (xy 80.821156 67.4005) (xy 80.821158 67.4005)
+				(xy 80.978844 67.4005) (xy 80.978845 67.400499) (xy 81.133497 67.369737) (xy 81.279179 67.309394)
+				(xy 81.410289 67.221789) (xy 81.521789 67.110289) (xy 81.609394 66.979179) (xy 81.669737 66.833497)
+				(xy 81.7005 66.678842) (xy 81.7005 66.521158) (xy 81.7005 66.521155) (xy 81.700499 66.521153) (xy 81.669738 66.36651)
+				(xy 81.669737 66.366503) (xy 81.669735 66.366498) (xy 81.609397 66.220827) (xy 81.60939 66.220814)
+				(xy 81.521789 66.089711) (xy 81.521786 66.089707) (xy 81.410292 65.978213) (xy 81.410288 65.97821)
+				(xy 81.279185 65.890609) (xy 81.279172 65.890602) (xy 81.133501 65.830264) (xy 81.133489 65.830261)
+				(xy 80.978845 65.7995) (xy 80.978842 65.7995) (xy 80.821158 65.7995) (xy 80.821155 65.7995) (xy 80.66651 65.830261)
+				(xy 80.666498 65.830264) (xy 80.520827 65.890602) (xy 80.520814 65.890609) (xy 80.389711 65.97821)
+				(xy 80.389707 65.978213) (xy 80.278213 66.089707) (xy 80.27821 66.089711) (xy 80.190609 66.220814)
+				(xy 80.190602 66.220827) (xy 80.130264 66.366498) (xy 80.130261 66.36651) (xy 80.0995 66.521153)
+				(xy 79.5 66.521153) (xy 79.5 64.7495) (xy 79.519685 64.682461) (xy 79.572489 64.636706) (xy 79.624 64.6255)
+				(xy 83.376 64.6255)
+			)
+		)
 	)
 	(embedded_fonts no)
 	(embedded_files
