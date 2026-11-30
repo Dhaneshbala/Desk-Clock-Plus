@@ -6,8 +6,9 @@ A Wi-Fi desk clock on a custom ESP32 PCB that shows the time, date and local wea
 
 ## What does it do
 
--Shows the **time and date88 on a 0.96" OLED (NTP time over Wifi,Sydney time zone)
--Shows the **current weather** from the Open-Meteo service
+ -Shows the **time and date88 on a 0.96" OLED (NTP time over Wifi,Sydney time zone)
+ 
+ -Shows the **current weather** from the Open-Meteo service
 - **Auto-dims** the screen in a dark room using a light sensor (LDR)
 - Has a **Pomodoro timer** (25 min focus / 5 min break) with a buzzer alert
 - Two buttons switch screens and control the timer
